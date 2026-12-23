@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Terminal Shania",
+  "version": "0.1.0",
+  "identifier": "es.shaniawebstudio.terminal",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{ "title": "Terminal Shania", "width": 1180, "height": 760, "minWidth": 560, "minHeight": 480 }],
+    "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": { "active": false, "publisher": "Shania Webstudio", "copyright": "© 2026 Shania Webstudio", "icon": ["icons/icon.png", "icons/icon.ico"] }
+}

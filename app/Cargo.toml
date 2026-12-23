@@ -1,0 +1,16 @@
+# © 2026 Shania Webstudio
+# SPDX-License-Identifier: GPL-3.0-only
+[package]
+name = "terminal-shania"
+version = "0.1.0"
+authors = ["Shania Webstudio"]
+edition = "2021"
+description = "Terminal propio de Claude (estilo Shania Luxe): TUI que envuelve el binario oficial claude sin modificar"
+license = "GPL-3.0-only"
+publish = false
+
+[dependencies]
+ratatui = "0.30"
+serde_json = "1"
+unicode-width = "0.2"
+anyhow = "1"

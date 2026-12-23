@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- © 2026 Shania Webstudio -->
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<html lang="es"><head><meta charset="utf-8"><title>Terminal Shania</title><link rel="stylesheet" href="vendor/xterm.css"><link rel="stylesheet" href="estilo.css"></head>
+<body class="A">
+<header><img class="marca" src="marca.svg" alt="" width="22" height="22"><span class="serif">TERMINAL SHANIA</span><span id="carpeta" class="dim"></span>
+  <nav><button id="vista" title="Cambiar de vista abre una sesión nueva"></button><button data-tema="A">Travertino</button><button data-tema="B">Noche ámbar</button><button data-tema="C">Cuero y latón</button></nav></header>
+<div class="cuerpo">
+  <aside><button id="nueva">Sesión nueva</button>
+    <h3>Sesiones</h3><div id="sesiones"></div>
+    <details id="tel"><summary>Telaraña <b id="tel-n"></b></summary><div id="telarana"></div></details>
+    <h3>Esta sesión</h3><dl>
+    <dt>Modelo</dt><dd id="modelo">—</dd><dt>Claude Code</dt><dd id="version">—</dd><dt>Permisos</dt><dd id="permisos">—</dd>
+    <dt>Coste del último turno</dt><dd id="coste">—</dd><dt>Duración</dt><dd id="duracion">—</dd></dl></aside>
+  <main><div id="inicio" hidden><img src="marca.svg" alt="" width="84" height="84"><h1 class="serif">Terminal Shania</h1>
+    <label>Programa claude<input id="i-claude" spellcheck="false" autocomplete="off"></label>
+    <label>Carpeta de trabajo (puedes arrastrarla aquí)<input id="i-carpeta" spellcheck="false" autocomplete="off"></label>
+    <p id="i-sesion" role="status"></p>
+    <div><button id="i-entrar" type="button">Iniciar sesión</button> <button id="i-empezar" type="button">Empezar</button></div>
+    <small>© 2026 Shania Webstudio</small></div><div id="sustituir" hidden>Hay una sesión de claude en marcha. Si abres otra, esta se cierra. <button id="sustituir-si">Sustituirla</button> <button id="sustituir-no">Seguir con ella</button></div><div id="salida" hidden>Hay una sesión en marcha. <button id="salir">Cerrarla y salir</button> <button id="quedar">Seguir</button></div><div id="term"></div><div id="hilo"></div>
+    <form id="forma"><span class="p">›</span><textarea id="entrada" rows="1" placeholder="Escribe aquí…" aria-label="Mensaje"></textarea><button type="button" id="parar" hidden>Parar (Esc)</button><span class="ay">Intro envía · Mayús+Intro, salto de línea</span></form></main>
+</div>
+<footer><span id="actividad">Arrancando…</span><span class="sp"></span>
+  <span>Contexto <span class="bar"><u id="b-ctx"></u></span> <b id="ctx">—</b></span>
+  <span>5 h <span class="bar"><u id="b-5h"></u></span> <b id="c5h">—</b></span>
+  <span>Semanal <span class="bar"><u id="b-sem"></u></span> <b id="csem">—</b></span></footer>
+<script src="vendor/xterm.js"></script><script src="vendor/addon-fit.js"></script><script src="vendor/addon-unicode11.js"></script><script src="terminal.js"></script><script src="app.js"></script></body></html>
